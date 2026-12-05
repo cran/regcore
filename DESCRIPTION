@@ -1,0 +1,25 @@
+Package: regcore
+Title: S3 Generic Functions for Regression Models
+Version: 0.1.0
+Authors@R: 
+    person("Ricardo Rasmussen", "Petterle", email = "ricardopetterle@ufpr.br",
+    role = c("aut", "cre", "cph"), comment = c(ORCID = "0000-0001-7735-1077"))
+Description: Defines S3 generic functions for model comparison, coefficient
+    summaries, goodness-of-fit tables, equation extraction, random-effects
+    summaries, diagnostic plots, variable selection, and methods reporting.
+    Model-specific implementations are supplied by packages that extend these
+    interfaces, allowing a consistent workflow across regression models.
+License: GPL (>= 3)
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+URL: https://github.com/rpetterle/regcore
+BugReports: https://github.com/rpetterle/regcore/issues
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+NeedsCompilation: no
+Packaged: 2026-11-12 20:41:01 UTC; runner
+Author: Ricardo Rasmussen Petterle [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0001-7735-1077>)
+Maintainer: Ricardo Rasmussen Petterle <ricardopetterle@ufpr.br>
+Repository: CRAN
+Date/Publication: 2026-12-05 15:50:07 UTC
